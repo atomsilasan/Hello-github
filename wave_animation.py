@@ -8,7 +8,7 @@ from matplotlib.animation import FuncAnimation, PillowWriter
 # ==========================
 A = 1.0                  # Amplitude (m)
 wavelength = 4.0         # Wavelength (m)
-frequency = 0.5          # Frequency (Hz)
+frequency = 1.0          # Frequency (Hz)
 
 k = 2 * np.pi / wavelength
 omega = 2 * np.pi * frequency
